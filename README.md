@@ -1,4 +1,4 @@
-![Khalid Alzahrani](assets/banner.svg)
+![Khalid Alzahrani](assets/banner-v2.svg)
 
 # Khalid Alzahrani
 

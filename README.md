@@ -21,5 +21,6 @@ I hold a B.Eng. in Computer Engineering and am currently pursuing a second B.Eng
 
 ![Professional Connections](assets/portfolio/heading-connections.svg)
 
-- **LinkedIn** — [linkedin.com/in/khalid-zahrani-/](https://www.linkedin.com/in/khalid-zahrani-/)
+[![LinkedIn](assets/portfolio/linkedin.svg)](https://www.linkedin.com/in/khalid-zahrani-/) **[LinkedIn](https://www.linkedin.com/in/khalid-zahrani-/)**
+
 - **Calculus from Zero** — [kxx07.github.io](https://kxx07.github.io/)

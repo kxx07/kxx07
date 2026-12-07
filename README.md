@@ -16,7 +16,9 @@ I hold a B.Eng. in Computer Engineering and am currently pursuing a second B.Eng
 
 **[KHZ Learning Labs](https://github.com/KHZ-Learning-Labs)** — Interactive learning platforms and scientific visualizations.
 
-**[C from Scratch](https://c-from-scratch.pages.dev/)** — Multilingual interactive C programming learning platform.
+[![C from Scratch — Interactive C programming in three languages](assets/portfolio/project-c-from-scratch.svg)](https://github.com/KHZ-Learning-Labs/C-from-Scratch)
+
+[Open the C from Scratch learning platform](https://c-from-scratch.pages.dev/).
 
 ![Education](assets/portfolio/heading-education.svg)
 

@@ -1,3 +1,5 @@
+![Khalid Alzahrani — Engineering Portfolio](assets/banner.svg)
+
 # Khalid Alzahrani
 
 **Computer Engineer | Electronic Information Engineering | Software & Embedded Systems**
@@ -10,17 +12,21 @@ I hold a B.Eng. in Computer Engineering and am pursuing a second B.Eng. in Elect
 
 ## Technical interests
 
-- **Software:** C, C++, JavaScript, Python, and engineering tools
-- **Hardware:** Embedded systems and electronics
-- **Engineering practice:** Automation, documentation, testing, and reproducible workflows
+| Software | Hardware | Engineering practice |
+| :--- | :--- | :--- |
+| `C` · `C++` · `Python` · `JavaScript` | Embedded systems · Electronics | Git · Automation · Testing · Documentation |
 
 ## Selected public projects
 
-| Project | Description |
-| --- | --- |
-| [Calculus from Zero](https://github.com/kxx07/kxx07.github.io) | Interactive calculus learning resources |
-| [QAMAR Releases](https://github.com/QAMAR-Engineering/qamar-releases) | Public release repository for QAMAR |
+[![Calculus from Zero — interactive calculus learning resources](assets/calculus.svg)](https://github.com/kxx07/kxx07.github.io)
+
+[Live website](https://kxx07.github.io/) · [Source repository](https://github.com/kxx07/kxx07.github.io)
+
+[![QAMAR Releases — local security and code-quality scanner](assets/qamar.svg)](https://github.com/QAMAR-Engineering/qamar-releases)
+
+[Public releases and documentation](https://github.com/QAMAR-Engineering/qamar-releases)
 
 ## Connect
 
 Open to professional connections and technical collaboration. Connect with me on [LinkedIn](https://www.linkedin.com/in/khalid-zahrani-/).
+

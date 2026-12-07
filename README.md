@@ -1,16 +1,26 @@
-## Hi there 👋
+# Khalid Alzahrani
 
-<!--
-**kxx07/kxx07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Engineer | Electronic Information Engineering | Software & Embedded Systems**
 
-Here are some ideas to get you started:
+[LinkedIn](https://www.linkedin.com/in/khalid-zahrani-/) · [Calculus from Zero](https://kxx07.github.io/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About
+
+I hold a B.Eng. in Computer Engineering and am pursuing a second B.Eng. in Electronic Information Engineering at Harbin Institute of Technology (HIT). My interests span software engineering, embedded systems, artificial intelligence, and engineering automation.
+
+## Technical interests
+
+- **Software:** C, C++, JavaScript, Python, and engineering tools
+- **Hardware:** Embedded systems and electronics
+- **Engineering practice:** Automation, documentation, testing, and reproducible workflows
+
+## Selected public projects
+
+| Project | Description |
+| --- | --- |
+| [Calculus from Zero](https://github.com/kxx07/kxx07.github.io) | Interactive calculus learning resources |
+| [QAMAR Releases](https://github.com/QAMAR-Engineering/qamar-releases) | Public release repository for QAMAR |
+
+## Connect
+
+Open to professional connections and technical collaboration. Connect with me on [LinkedIn](https://www.linkedin.com/in/khalid-zahrani-/).

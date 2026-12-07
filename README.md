@@ -1,32 +1,25 @@
-![Khalid Alzahrani](assets/banner-v2.svg)
+![Khalid Alzahrani — Computer Engineering and Electronic Information Engineering — Embedded Systems and AI](assets/portfolio/hero.svg)
 
-# Khalid Alzahrani
+![About](assets/portfolio/heading-about.svg)
 
-**Computer Engineering and Electronic Information Engineering | Embedded Systems & AI**
+I hold a B.Eng. in Computer Engineering and am currently pursuing a second B.Eng. in Electronic Information Engineering at Harbin Institute of Technology.
 
-[LinkedIn](https://www.linkedin.com/in/khalid-zahrani-/) · [Calculus from Zero](https://kxx07.github.io/)
+![Technical Interests](assets/portfolio/heading-technical.svg)
 
-## About
+![C, C++, Python, JavaScript, Git, Docker, Linux, Embedded Systems, AI](assets/portfolio/technical-badges.svg)
 
-I hold a B.Eng. in Computer Engineering and am pursuing a second B.Eng. in Electronic Information Engineering at Harbin Institute of Technology (HIT). My interests focus on embedded systems, artificial intelligence, and engineering automation.
+![Selected Projects](assets/portfolio/heading-projects.svg)
 
-## Technical interests
+[![Calculus from Zero — Interactive calculus learning resources](assets/portfolio/project-calculus.svg)](https://github.com/kxx07/kxx07.github.io)
 
-| Software | Hardware | Engineering practice |
-| :--- | :--- | :--- |
-| `C` · `C++` · `Python` · `JavaScript` | Embedded systems · Electronics | Git · Automation · Testing · Documentation |
+[![QAMAR Releases — Local security and code-quality scanner](assets/portfolio/project-qamar.svg)](https://github.com/QAMAR-Engineering/qamar-releases)
 
-## Selected public projects
+![Education](assets/portfolio/heading-education.svg)
 
-[![Calculus from Zero — interactive calculus learning resources](assets/calculus.svg)](https://github.com/kxx07/kxx07.github.io)
+- **Computer Engineering** — B.Eng.
+- **Harbin Institute of Technology** — Electronic Information Engineering, B.Eng. in progress.
 
-[Live website](https://kxx07.github.io/) · [Source repository](https://github.com/kxx07/kxx07.github.io)
+![Professional Connections](assets/portfolio/heading-connections.svg)
 
-[![QAMAR Releases — local security and code-quality scanner](assets/qamar.svg)](https://github.com/QAMAR-Engineering/qamar-releases)
-
-[Public releases and documentation](https://github.com/QAMAR-Engineering/qamar-releases)
-
-## Connect
-
-Open to professional connections and technical collaboration. Connect with me on [LinkedIn](https://www.linkedin.com/in/khalid-zahrani-/).
-
+- **LinkedIn** — [linkedin.com/in/khalid-zahrani-/](https://www.linkedin.com/in/khalid-zahrani-/)
+- **Calculus from Zero** — [kxx07.github.io](https://kxx07.github.io/)

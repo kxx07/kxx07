@@ -14,6 +14,10 @@ I hold a B.Eng. in Computer Engineering and am currently pursuing a second B.Eng
 
 [![QAMAR Releases — Local security and code-quality scanner](assets/portfolio/project-qamar.svg)](https://github.com/QAMAR-Engineering/qamar-releases)
 
+**[KHZ Learning Labs](https://github.com/KHZ-Learning-Labs)** — Interactive learning platforms and scientific visualizations.
+
+**[C from Scratch](https://c-from-scratch.pages.dev/)** — Multilingual interactive C programming learning platform.
+
 ![Education](assets/portfolio/heading-education.svg)
 
 - **Computer Engineering** — B.Eng.

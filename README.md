@@ -1,14 +1,14 @@
-![Khalid Alzahrani — Engineering Portfolio](assets/banner.svg)
+![Khalid Alzahrani](assets/banner.svg)
 
 # Khalid Alzahrani
 
-**Computer Engineer | Electronic Information Engineering | Software & Embedded Systems**
+**Computer Engineering and Electronic Information Engineering | Embedded Systems & AI**
 
 [LinkedIn](https://www.linkedin.com/in/khalid-zahrani-/) · [Calculus from Zero](https://kxx07.github.io/)
 
 ## About
 
-I hold a B.Eng. in Computer Engineering and am pursuing a second B.Eng. in Electronic Information Engineering at Harbin Institute of Technology (HIT). My interests span software engineering, embedded systems, artificial intelligence, and engineering automation.
+I hold a B.Eng. in Computer Engineering and am pursuing a second B.Eng. in Electronic Information Engineering at Harbin Institute of Technology (HIT). My interests focus on embedded systems, artificial intelligence, and engineering automation.
 
 ## Technical interests
 

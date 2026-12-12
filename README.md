@@ -2,7 +2,7 @@
 
 ![About](assets/portfolio/heading-about.svg)
 
-I hold a B.Eng. in Computer Engineering and am currently pursuing a second B.Eng. in Electronic Information Engineering at Harbin Institute of Technology.
+I hold a Bachelor in Computer Engineering and am currently pursuing a second B.Eng. in Electronic Information Engineering at Harbin Institute of Technology.
 
 ![Technical Interests](assets/portfolio/heading-technical.svg)
 
@@ -22,7 +22,7 @@ I hold a B.Eng. in Computer Engineering and am currently pursuing a second B.Eng
 
 ![Education](assets/portfolio/heading-education.svg)
 
-- **Computer Engineering** — B.Eng.
+- **Computer Engineering** — Bachelor in Computer Engineering, Umm Al-Qura University.
 - **Harbin Institute of Technology** — Electronic Information Engineering, B.Eng. in progress.
 
 ![Professional Connections](assets/portfolio/heading-connections.svg)
